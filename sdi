@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LPコード自動生成メーカー</title>
+<style>
+  body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: #f4f5f7;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  h2 {
+    font-size: 1.2rem;
+    border-bottom: 2px solid #333;
+    padding-bottom: 5px;
+  }
+  .input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #f9f9f9;
+    border: 1px dashed #ccc;
+  }
+  .input-row input[type="text"] {
+    width: 300px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  .add-btn {
+    margin-bottom: 20px;
+    padding: 8px 15px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  .generate-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    margin: 30px 0;
+  }
+  textarea {
+    width: 100%;
+    height: 300px;
+    padding: 10px;
+    font-family: monospace;
+    font-size: 14px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>LPコード生成メーカー</h1>
+
+  <h2>PCバージョン</h2>
+  <div id="pc-container"></div>
+  <button class="add-btn" onclick="addInputRow('pc')">＋ PC画像を追加</button>
+
+  <h2>SPバージョン</h2>
+  <div id="sp-container"></div>
+  <button class="add-btn" onclick="addInputRow('sp')">＋ SP画像を追加</button>
+
+  <button class="generate-btn" onclick="generateCode()">コードを生成する</button>
+
+  <h2>出力結果</h2>
+  <textarea id="output-code" readonly placeholder="ここに生成されたコードが出力されます"></textarea>
+</div>
+
+<script>
+  let pcCount = 0;
+  let spCount = 0;
+
+  // 行を追加する関数
+  function addInputRow(type) {
+    const isPc = type === 'pc';
+    const count = isPc ? ++pcCount : ++spCount;
+    const container = document.getElementById(`${type}-container`);
+    
+    const row = document.createElement('div');
+    row.className = 'input-row';
+    
+    row.innerHTML = `
+      <strong>${type.toUpperCase()}${count}</strong>
+      <input type="text" class="img-url" placeholder="画像URL">
+      <label>
+        <input type="checkbox" class="link-check" onchange="toggleLink(this)"> リンクを付ける
+      </label>
+      <input type="text" class="link-url" placeholder="リンク先URL" style="display:none;">
+    `;
+    
+    container.appendChild(row);
+  }
+
+  // リンクチェックボックスの表示・非表示切り替え
+  function toggleLink(checkbox) {
+    const linkInput = checkbox.parentElement.nextElementSibling;
+    linkInput.style.display = checkbox.checked ? 'inline-block' : 'none';
+  }
+
+  // ギチギチのルールに従ってコードを生成
+  function generateCode() {
+    const styleBlock = `<style>
+.m10{margin: 0 10%;}
+.m300{margin: 300%;}
+.p10{padding: 5%;}
+.pc { display: block !important; }
+.sp { display: none !important; }
+@media only screen and (max-width: 750px) {.pc { display: none !important; }.sp { display: block !important; }}
+</style>`;
+
+    // PC部分の生成 (改行なしのギチギチ結合)
+    let pcHtml = `<!--pcバージョン-->\n<div class="pc m10">\n`;
+    const pcRows = document.querySelectorAll('#pc-container .input-row');
+    pcRows.forEach((row, index) => {
+      const imgUrl = row.querySelector('.img-url').value.trim();
+      const hasLink = row.querySelector('.link-check').checked;
+      const linkUrl = row.querySelector('.link-url').value.trim();
+      
+      if (imgUrl) {
+        let tag = `<img src="${imgUrl}" alt="PC${index + 1}">`;
+        if (hasLink && linkUrl) {
+          tag = `<a href="${linkUrl}">${tag}</a>`;
+        }
+        pcHtml += tag;
+      }
+    });
+    pcHtml += `\n</div>`;
+
+    // SP部分の生成 (改行なしのギチギチ結合)
+    let spHtml = `<!--spバージョン-->\n<div class="sp">\n`;
+    const spRows = document.querySelectorAll('#sp-container .input-row');
+    spRows.forEach((row, index) => {
+      const imgUrl = row.querySelector('.img-url').value.trim();
+      const hasLink = row.querySelector('.link-check').checked;
+      const linkUrl = row.querySelector('.link-url').value.trim();
+      
+      if (imgUrl) {
+        let tag = `<img src="${imgUrl}" alt="SP${index + 1}">`;
+        if (hasLink && linkUrl) {
+          tag = `<a href="${linkUrl}">${tag}</a>`;
+        }
+        spHtml += tag;
+      }
+    });
+    spHtml += `\n</div>`;
+
+    // 最終結合
+    const finalResult = `${styleBlock}\n\n${pcHtml}\n\n\n${spHtml}`;
+    document.getElementById('output-code').value = finalResult;
+  }
+
+  // 初期ロード時にデフォルトで5行ずつ用意しておく
+  window.onload = () => {
+    for(let i = 0; i < 5; i++) addInputRow('pc');
+    for(let i = 0; i < 5; i++) addInputRow('sp');
+  };
+</script>
+
+</body>
+</html>
