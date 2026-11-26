@@ -1,4 +1,9 @@
 {
+  "相場 凛星": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27663/01_AIBARION.jpg",
+    "color": "#e65d51"
+  },
   "蒼井 凱斗": {
     "team": "福岡",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26391/%E8%92%BC%E4%BA%95%E5%87%B1%E6%96%97.jpg",
@@ -11,13 +16,8 @@
   },
   "浅岡 大智": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/20972/%E6%B5%85%E5%B2%A1.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27785/%E6%B5%85%E5%B2%A1_2026_.jpg",
     "color": "#3fc7db"
-  },
-  "朝陽 海翔": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25406/%E6%9C%9D%E9%99%BD%E6%B5%B7%E7%BF%94%E5%AE%A3%E6%9D%90_1AK03804.jpg",
-    "color": "#e65d51"
   },
   "麻生 和希": {
     "team": "福岡",
@@ -26,7 +26,7 @@
   },
   "穴山 和空": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25778/%E7%A9%B4%E5%B1%B1%E5%92%8C%E7%A9%BA.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27538/202610_%E7%A9%B4%E5%B1%B1%E5%92%8C%E7%A9%BA.jpg",
     "color": "#ebc702"
   },
   "有泉 律": {
@@ -36,7 +36,7 @@
   },
   "有岡 歩斗": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25525/%E6%9C%89%E5%B2%A1.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27791/%E6%9C%89%E5%B2%A1_2026_.jpg",
     "color": "#3fc7db"
   },
   "安東 勇弥": {
@@ -46,67 +46,52 @@
   },
   "池田 楓雅": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/21940/%E6%B1%A0%E7%94%B0.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27760/%E6%B1%A0%E7%94%B0_2026__.jpg",
     "color": "#3fc7db"
+  },
+  "石井 秀明": {
+    "team": "沖縄",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27711/ishiihideaki_sen01_L.jpg",
+    "color": "#ca86de"
   },
   "石川 綾眞": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25779/%E7%9F%B3%E5%B7%9D%E7%B6%BE%E7%9C%9E.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27539/202610_%E7%9F%B3%E5%B7%9D%E7%B6%BE%E7%9C%9E.jpg",
     "color": "#ebc702"
   },
   "石山 颯透": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24811/01_ISHIYAMA_FUTO.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27328/IshiyamaFuto.jpg",
     "color": "#e65d51"
   },
   "伊藤 介都": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25780/%E4%BC%8A%E8%97%A4%E4%BB%8B%E9%83%BD.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27540/202610_%E4%BC%8A%E8%97%A4%E4%BB%8B%E9%83%BD.jpg",
     "color": "#ebc702"
-  },
-  "伊藤 佑晟": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22749/%E4%BC%8A%E8%97%A4%E4%BD%91%E6%99%9F%E5%AE%A3%E6%9D%90%E5%86%99%E7%9C%9F.jpg",
-    "color": "#e65d51"
   },
   "伊藤 柚葵": {
     "team": "Not Found",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26238/%E4%BC%8A%E8%97%A4%E6%9F%9A%E8%91%B5.jpg",
     "color": "#ff6fb1"
   },
-  "稲毛 眞生": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25127/%E7%A8%B2%E6%AF%9B%E7%9C%9E%E7%94%9F_%E5%AE%A3%E6%9D%90%E5%86%99%E7%9C%9F__2.jpeg",
-    "color": "#e65d51"
+  "稲村 蒼": {
+    "team": "沖縄",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27705/inamuraoa_sen01_L.jpg",
+    "color": "#ca86de"
   },
   "乾 琉翔": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26515/%E4%B9%BE_%E3%82%A2%E3%83%BC%E5%86%99_KL10310.jpg",
-    "color": "#e65d51"
-  },
-  "犬飼 太陽": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19100/%E7%8A%AC%E9%A3%BC%E5%A4%AA%E9%99%BD_%E5%AE%A3%E6%9D%90.jpg",
-    "color": "#e65d51"
-  },
-  "今井 冬空": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22214/imaitoa_sen02.jpg",
-    "color": "#e65d51"
-  },
-  "岩崎 在真": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/21930/tokyo_iwasakiaruma.JPG",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27698/01_INUIRIU.jpg",
     "color": "#e65d51"
   },
   "上田 悠斗": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26483/%E4%B8%8A%E7%94%B0%E6%82%A0%E6%96%97_REV1.JPG",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27541/202610_%E4%B8%8A%E7%94%B0%E6%82%A0%E6%96%97.jpg",
     "color": "#ebc702"
   },
   "江口 勢梧": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25782/%E6%B1%9F%E5%8F%A3%E5%8B%A2%E6%A2%A7.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27542/202610_%E6%B1%9F%E5%8F%A3%E5%8B%A2%E6%A2%A7.jpg",
     "color": "#ebc702"
   },
   "蛯原 颯樹": {
@@ -114,9 +99,14 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26393/%E8%9B%AF%E5%8E%9F%E9%A2%AF%E6%A8%B9.jpg",
     "color": "#aaa"
   },
+  "欧 恵斗": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27688/01_OUAYATO.jpg",
+    "color": "#e65d51"
+  },
   "大倉 琉人": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/13908/rihito.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26918/%E5%A4%A7%E5%80%89%E7%90%89%E4%BA%BA.png",
     "color": "#e65d51"
   },
   "大﨑 翔真": {
@@ -124,20 +114,20 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26239/%E5%A4%A7%EF%A8%91%E7%BF%94%E7%9C%9F.jpg",
     "color": "#ff6fb1"
   },
-  "大野 遥斗": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25078/BB7th-SAKURA_03_OHNO_HARUTO.jpg",
-    "color": "#e65d51"
-  },
   "岡本 拓門": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/21937/%E5%B2%A1%E6%9C%AC.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27772/%E5%B2%A1%E6%9C%AC_2026_.jpg",
     "color": "#3fc7db"
   },
   "小川 碧詩": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25505/%E5%B0%8F%E5%B7%9D.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27778/%E5%B0%8F%E5%B7%9D_2026_.jpg",
     "color": "#3fc7db"
+  },
+  "尾越 海晟": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27699/02_OGOSHIKAISEI.jpg",
+    "color": "#e65d51"
   },
   "織田 夢叶": {
     "team": "福岡",
@@ -146,7 +136,7 @@
   },
   "小野 颯斗": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26510/%E5%B0%8F%E9%87%8E%E9%A2%AF%E6%96%97_%E5%AE%A3%E6%9D%90.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27329/OnoHayato.jpg",
     "color": "#e65d51"
   },
   "金枝 慧": {
@@ -159,14 +149,14 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22293/%E7%A5%9E%E6%9E%97%E7%9A%87%E6%88%90.jpg",
     "color": "#51be87"
   },
-  "亀山 萊主": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/21934/tokyo_kameyamaraizu2.JPG",
-    "color": "#e65d51"
+  "神本 恵眞": {
+    "team": "沖縄",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27709/kamimotoema_sen01_L.jpg",
+    "color": "#ca86de"
   },
   "河野 航大": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19412/KODAI-4345.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26920/%E6%B2%B3%E9%87%8E%E8%88%AA%E5%A4%A7.jpg",
     "color": "#e65d51"
   },
   "神田 篤人": {
@@ -174,159 +164,114 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26395/%E7%A5%9E%E7%94%B0%E7%AF%A4%E4%BA%BA.jpg",
     "color": "#aaa"
   },
-  "北島 岬": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/21932/tokyo_kitajimamisaki.jpeg",
-    "color": "#e65d51"
+  "許田 結斗": {
+    "team": "沖縄",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27707/kyodayuito_sen01_L.jpg",
+    "color": "#ca86de"
   },
   "栗原 優翔": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26516/%E6%A0%97%E5%8E%9F_%E3%82%A2%E3%83%BC%E5%86%99_KL10744.jpg",
-    "color": "#e65d51"
-  },
-  "黒澤 諒": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/18786/%E9%BB%92%E6%BE%A4%E8%AB%92.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27697/03_KURIHARAYUTO.jpg",
     "color": "#e65d51"
   },
   "小島 歩琉": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/21723/IMG_1579.JPG",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26921/%E5%B0%8F%E5%B3%B6.png",
     "color": "#e65d51"
   },
   "後藤 陽向": {
-    "team": "福岡",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24655/gotohinata.jpg",
-    "color": "#aaa"
+    "team": "by standard",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27234/_C2_6413.jpg",
+    "color": "#757575"
   },
   "小林 郁大": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19407/IKUMA-3830.jpg",
-    "color": "#e65d51"
-  },
-  "雑賀 亮宇": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19357/tokyo_saigaryo.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27700/04_KOBAYASHIIKUMA.jpg",
     "color": "#e65d51"
   },
   "齋藤 秀馬": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22390/tokyo_saitosyuma.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27689/02_SAITOSHUMA.jpg",
     "color": "#e65d51"
   },
   "榊原 優悟": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25783/%E6%A6%8A%E5%8E%9F%E5%84%AA%E6%82%9F.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27543/202610_%E6%A6%8A%E5%8E%9F%E5%84%AA%E6%82%9F.jpg",
     "color": "#ebc702"
   },
   "佐多 伊徳": {
-    "team": "福岡",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24654/satainori.jpg",
-    "color": "#aaa"
+    "team": "by standard",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27245/_C2_6259.jpg",
+    "color": "#757575"
   },
   "佐藤 想": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26512/%E4%BD%90%E8%97%A4%E6%83%B3_%E5%AE%A3%E6%9D%90.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27330/SatoSou.jpg",
     "color": "#e65d51"
-  },
-  "佐藤 大志": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19533/%E5%A4%A7%E5%BF%97HP%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2.jpg",
-    "color": "#e65d51"
-  },
-  "佐藤 来未登": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26261/%E4%BD%90%E8%97%A4%E6%9D%A5%E6%9C%AA%E7%99%BB__1_.jpg",
-    "color": "#e65d51"
-  },
-  "真田 理希": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22747/%E7%B4%99%E8%B3%87%E6%96%99%EF%BC%92.jpg",
-    "color": "#e65d51"
-  },
-  "三戸 琳仁": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25082/BB7th-SKY_01_SANDO_RIHITO.jpg",
-    "color": "#e65d51"
-  },
-  "柴田 龍之介": {
-    "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22744/%E6%9F%B4%E7%94%B0%E9%BE%8D%E4%B9%8B%E4%BB%8B_%E5%AE%A3%E6%9D%90_.jpg",
-    "color": "#3fc7db"
   },
   "島田 帆純": {
     "team": "東京",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/18357/tokyo_hozumi.jpg",
     "color": "#e65d51"
   },
-  "嶋原 叶人": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19099/%E5%B6%8B%E5%8E%9F%E5%8F%B6%E4%BA%BA_%E5%AE%A3%E6%9D%90.jpg",
-    "color": "#e65d51"
-  },
   "白石 嵐丸": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25506/%E7%99%BD%E7%9F%B3.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27812/%E7%99%BD%E7%9F%B3__2026_.jpg",
     "color": "#3fc7db"
   },
   "城山 奏": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24812/02_SHIROYAMA_SO.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27331/ShiroyamaSou.jpg",
+    "color": "#e65d51"
+  },
+  "杉﨑 奏仁": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27332/SugisakiKanato.jpg",
     "color": "#e65d51"
   },
   "鈴木 瑛斗": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26485/%E9%88%B4%E6%9C%A8%E7%91%9B%E6%96%97_REV1.JPG",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27779/%E9%88%B4%E6%9C%A8__2026_.jpg",
     "color": "#3fc7db"
-  },
-  "鈴木 智有": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/23667/chiari_mini.jpg",
-    "color": "#e65d51"
-  },
-  "須藤 琉偉": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22854/BOYZTERIOS_04_SUDO_RUI.jpg",
-    "color": "#e65d51"
-  },
-  "関山 春": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24813/03_SEKIYAMA_HARU.jpg",
-    "color": "#e65d51"
   },
   "高橋 駿斗": {
     "team": "仙台",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22289/takahashi.jpg",
     "color": "#51be87"
   },
-  "髙橋 夢人": {
-    "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25508/%E9%AB%99%E6%A9%8B.jpg",
-    "color": "#3fc7db"
+  "髙橋 蓮": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27721/01_TAKAHASHIREN.jpg",
+    "color": "#e65d51"
+  },
+  "多嶋 湊": {
+    "team": "名古屋",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27544/202610_%E5%A4%9A%E5%B6%8B%E6%B9%8A.jpg",
+    "color": "#ebc702"
   },
   "武市 尚士": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26484/%E6%AD%A6%E5%B8%82%E5%B0%9A%E5%A3%AB_REV1.JPG",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27545/202610_%E6%AD%A6%E5%B8%82%E5%B0%9A%E5%A3%AB.jpg",
     "color": "#ebc702"
+  },
+  "橘 留加": {
+    "team": "福岡",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26889/%E6%A9%98%E7%95%99%E5%8A%A0.jpg",
+    "color": "#aaa"
   },
   "立石 翔真": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24814/04_TATEISHI_SHOMA.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27722/02_TATEISHISHOMA.jpg",
     "color": "#e65d51"
   },
   "田中 隆之介": {
-    "team": "福岡",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24652/tanaka.jpg",
-    "color": "#aaa"
-  },
-  "谷澤 翔麻": {
-    "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25770/%E8%B0%B7%E6%BE%A4%E7%BF%94%E9%BA%BB.jpeg",
-    "color": "#ebc702"
+    "team": "by standard",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27241/_C2_6548.jpg",
+    "color": "#757575"
   },
   "玉木 盛柊": {
     "team": "沖縄",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26298/202604_tamakiseisyu.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27720/tamakiseisyu_sen01_L.jpg",
     "color": "#ca86de"
   },
   "千葉 悠斗": {
@@ -336,77 +281,87 @@
   },
   "月花 圭志": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25785/%E6%9C%88%E8%8A%B1%E5%9C%AD%E5%BF%97.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27546/202610_%E6%9C%88%E8%8A%B1%E5%9C%AD%E5%BF%97.jpg",
     "color": "#ebc702"
   },
   "角田 蓮介": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26517/%E8%A7%92%E7%94%B0_%E3%82%A2%E3%83%BC%E5%86%99_KL19775.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27664/02_TSUNODARENSUKE.jpg",
     "color": "#e65d51"
+  },
+  "富谷 景": {
+    "team": "仙台",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27260/EBiDANSENDAI_%E5%AF%8C%E8%B0%B7%E6%99%AF.jpg",
+    "color": "#51be87"
   },
   "長岡 德斉": {
-    "team": "福岡",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26396/%E9%95%B7%E5%B2%A1%E5%BE%B7%E6%96%89.jpg",
-    "color": "#aaa"
-  },
-  "長岡 伶旺": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19101/%E9%95%B7%E5%B2%A1%E4%BC%B6%E6%97%BA_%E5%AE%A3%E6%9D%90.jpg",
-    "color": "#e65d51"
-  },
-  "長﨑 大晟": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22857/BOYZTERIOS_06_NAGASAKI_TAISEI.jpg",
-    "color": "#e65d51"
+    "team": "by standard",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27232/_C2_5882.jpg",
+    "color": "#757575"
   },
   "永沼 瑛太": {
-    "team": "福岡",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26397/%E6%B0%B8%E6%B2%BC%E7%91%9B%E5%A4%AA.jpg",
-    "color": "#aaa"
+    "team": "by standard",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27239/_C2_5928.jpg",
+    "color": "#757575"
   },
-  "中野 龍": {
+  "中村 純羽": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22858/BOYZTERIOS_07_NAKANO_RYU.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27690/03_NAKAMURASUMIHA.jpg",
     "color": "#e65d51"
   },
   "中村 有": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25786/%E4%B8%AD%E6%9D%91%E6%9C%89.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27547/202610_%E4%B8%AD%E6%9D%91%E6%9C%89.jpg",
     "color": "#ebc702"
   },
   "永山 賢": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26316/%E6%B0%B8%E5%B1%B1%E8%B3%A2.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27548/202610_%E6%B0%B8%E5%B1%B1%E8%B3%A2.jpg",
     "color": "#ebc702"
   },
   "凪 海音": {
     "team": "沖縄",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26299/202604_nagiamane.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27719/nagiamane_sen01_L.jpg",
     "color": "#ca86de"
+  },
+  "夏目 聖大": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27691/04_NATSUMEOUKA.jpg",
+    "color": "#e65d51"
+  },
+  "那覇 琉真": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27692/05_NAHARYUMA.jpg",
+    "color": "#e65d51"
   },
   "成田 粋": {
     "team": "Not Found",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26240/%E6%88%90%E7%94%B0%E7%B2%8B.jpg",
     "color": "#ff6fb1"
   },
-  "西田 瑛音": {
-    "team": "沖縄",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26300/202604_nishidaeito.jpg",
-    "color": "#ca86de"
-  },
-  "西村 悠里": {
+  "鳴海 あさひ": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22878/%E8%A5%BF%E6%9D%91%E6%82%A0%E9%87%8C%E5%AE%A3%E6%9D%90%E5%86%99%E7%9C%9F.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27723/03_NARUMIASAHI.jpg",
     "color": "#e65d51"
   },
-  "希望": {
-    "team": "福岡",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24656/nozomi0.jpg",
-    "color": "#aaa"
+  "西田 瑛音": {
+    "team": "沖縄",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27718/nishidaeito_sen01_L.jpg",
+    "color": "#ca86de"
   },
-  "徳寿": {
+  "二宮 一樹": {
+    "team": "名古屋",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27549/202610_%E4%BA%8C%E5%AE%AE%E4%B8%80%E6%A8%B9.jpg",
+    "color": "#ebc702"
+  },
+  "希望": {
+    "team": "by standard",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27243/_C2_6182.jpg",
+    "color": "#757575"
+  },
+  "林 徳寿": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19413/NORITOSHI-3606.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27724/04_HAYASHINORITOSHI.jpg",
     "color": "#e65d51"
   },
   "萩原 竜斗": {
@@ -414,19 +369,19 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22294/%E8%90%A9%E5%8E%9F%E7%AB%9C%E6%96%97.jpg",
     "color": "#51be87"
   },
-  "畑 駿平": {
-    "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25509/%E7%95%91.jpg",
-    "color": "#3fc7db"
+  "玻名城 空": {
+    "team": "沖縄",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27714/hanashirosora_sen01_L.jpg",
+    "color": "#ca86de"
   },
   "濱里 珀琉": {
     "team": "沖縄",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26301/202604_hamazatoharyu.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27717/hamazatoharyu_sen01_L.jpg",
     "color": "#ca86de"
   },
   "林 新竜": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25787/%E6%9E%97%E6%96%B0%E7%AB%9C.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27550/202610_%E6%9E%97%E6%96%B0%E7%AB%9C.jpg",
     "color": "#ebc702"
   },
   "葉山 ことり": {
@@ -436,43 +391,38 @@
   },
   "原 昇亜": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25788/%E5%8E%9F%E6%98%87%E4%BA%9C.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27551/202610_%E5%8E%9F%E6%98%87%E4%BA%9C.jpg",
     "color": "#ebc702"
+  },
+  "平山 湊斗": {
+    "team": "福岡",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26887/%E5%B9%B3%E5%B1%B1%E6%B9%8A%E6%96%97.jpg",
+    "color": "#aaa"
   },
   "福本 花道": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26518/%E7%A6%8F%E6%9C%AC_%E3%82%A2%E3%83%BC%E5%86%99_KL11725.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27665/03_FUKUMOTOHANAMICHI.jpg",
     "color": "#e65d51"
   },
   "藤澤 敬梧": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22360/CZ24_fujisawakeigo.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27725/05_FUJISAWAKEIGO.jpg",
     "color": "#e65d51"
   },
   "藤原 聖": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19411/KIYORA-2996.jpg",
-    "color": "#e65d51"
-  },
-  "前出 燿志": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25536/%E5%89%8D%E5%87%BA%E7%87%BF%E5%BF%97%E5%AE%A3%E6%9D%90.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26930/%E8%97%A4%E5%8E%9F%E8%81%96__1_.jpg",
     "color": "#e65d51"
   },
   "松岡 郁弥": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25512/%E6%9D%BE%E5%B2%A1.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27823/%E6%9D%BE%E5%B2%A1_2026_.jpg",
     "color": "#3fc7db"
   },
-  "松木 琉可": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25488/%E6%9D%BE%E6%9C%A8%E7%90%89%E5%8F%AF%E5%AE%A3%E6%9D%90.jpg",
-    "color": "#e65d51"
-  },
   "松下 新史": {
-    "team": "福岡",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24653/matsushita.jpg",
-    "color": "#aaa"
+    "team": "by standard",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27236/_C2_6020.jpg",
+    "color": "#757575"
   },
   "松本 隆太郎": {
     "team": "福岡",
@@ -481,12 +431,17 @@
   },
   "松山 聖矢": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25510/%E6%9D%BE%E5%B1%B1.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27790/%E6%9D%BE%E5%B1%B1__2026_.jpg",
     "color": "#3fc7db"
+  },
+  "間山 陽色": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27702/05_MAYAMAHIIRO.jpg",
+    "color": "#e65d51"
   },
   "丸山 レオン": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24815/05_MARUYAMA_LEON.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27333/MaruyamaLeon.jpg",
     "color": "#e65d51"
   },
   "水上 星矢": {
@@ -494,19 +449,19 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26241/%E6%B0%B4%E4%B8%8A%E6%98%9F%E7%9F%A2.jpg",
     "color": "#ff6fb1"
   },
-  "光延 ジヨウ": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/23357/LF_Criminal_LOVE_07_MITSUNOBU_JIYO.jpg",
-    "color": "#e65d51"
-  },
   "宮﨑 大空": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25511/%E5%AE%AE%EF%A8%91.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27824/%E5%AE%AE%EF%A8%91_2026_.jpg",
     "color": "#3fc7db"
   },
   "宮崎 琉壱": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22439/tokyo_miyazakirui.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27701/06_MIYAZAKIRUI.jpg",
+    "color": "#e65d51"
+  },
+  "宮里 怜": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27693/06_MIYAZATOREN.jpg",
     "color": "#e65d51"
   },
   "宮原 舜登": {
@@ -514,25 +469,20 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/21728/IMG_1577.JPG",
     "color": "#aaa"
   },
-  "宮本 琉成": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25081/BB7th-SAKURA_06_MIYAMOTO_RYUSEI.jpg",
-    "color": "#e65d51"
-  },
   "宮良 大": {
     "team": "沖縄",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26302/202604_miyarahiro.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27716/miyarahiro_sen01_L.jpg",
     "color": "#ca86de"
   },
   "森口 智仁": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/24816/06_MORIGUCHI_TOMOHITO.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27726/moriguchi_kari.jpg",
     "color": "#e65d51"
   },
-  "守本 勝俱": {
-    "team": "沖縄",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26303/202604_morimotokatsugu.jpg",
-    "color": "#ca86de"
+  "門馬 幸斗": {
+    "team": "仙台",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27257/EBiDANSENDAI_%E9%96%80%E9%A6%AC%E5%B9%B8%E6%96%97.jpg",
+    "color": "#51be87"
   },
   "矢島 優斗": {
     "team": "Not Found",
@@ -541,12 +491,12 @@
   },
   "矢野原 圭吾": {
     "team": "大阪",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25513/%E7%9F%A2%E9%87%8E%E5%8E%9F.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27767/%E7%9F%A2%E9%87%8E%E5%8E%9F_2026_.jpg",
     "color": "#3fc7db"
   },
   "山口 暖人": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/19408/HARUHI-2817.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27666/04_YAMAGUCHIHARUHI.jpg",
     "color": "#e65d51"
   },
   "山下 唯登": {
@@ -554,20 +504,20 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26399/%E5%B1%B1%E4%B8%8B%E5%94%AF%E7%99%BB.jpg",
     "color": "#aaa"
   },
-  "祐楽": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25215/IMG_5232.jpeg",
-    "color": "#e65d51"
-  },
   "横山 瑛音": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26481/%E6%A8%AA%E5%B1%B1%E7%91%9B%E9%9F%B3_REV1.JPG",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27667/05_YOKOYAMAEITO.jpg",
     "color": "#e65d51"
   },
   "吉井 悠真": {
     "team": "沖縄",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26304/202604_yoshiiyuma.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27715/yoshiiyuma_sen01_L.jpg",
     "color": "#ca86de"
+  },
+  "吉浦 陽": {
+    "team": "東京",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27694/07_YOSHIURAHARU.jpg",
+    "color": "#e65d51"
   },
   "吉岡 蒼": {
     "team": "福岡",
@@ -576,22 +526,17 @@
   },
   "吉﨑 翼": {
     "team": "名古屋",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25771/%E5%90%89%EF%A8%91_%E7%BF%BC.jpeg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27552/202610_%E5%90%89%EF%A8%91%E7%BF%BC.jpg",
     "color": "#ebc702"
   },
   "吉澤 レイン": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26514/%E5%90%89%E6%BE%A4%E3%83%AC%E3%82%A4%E3%83%B3%E5%AE%A3%E6%9D%90.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27334/YoshizawaRain.jpg",
     "color": "#e65d51"
   },
   "吉田 颯真": {
     "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26482/%E5%90%89%E7%94%B0%E9%A2%AF%E7%9C%9F_REV1.JPG",
-    "color": "#e65d51"
-  },
-  "りきまる": {
-    "team": "東京",
-    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/22860/BOYZTERIOS_09_RIKIMARU.jpg",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/27668/06_YOSHIDASOMA.jpg",
     "color": "#e65d51"
   },
   "相原 一心": {
@@ -607,6 +552,11 @@
   "飯世 善文": {
     "team": "",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25077/BB7th-SAKURA_02_IISE_YOSHIFUMI.jpg",
+    "color": "#757575"
+  },
+  "大野 遥斗": {
+    "team": "",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26919/%E5%A4%A7%E9%87%8E%E9%81%A5%E6%96%97.jpg",
     "color": "#757575"
   },
   "柏木 悠": {
@@ -639,6 +589,11 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/14227/loveone_sasahara.jpg",
     "color": "#757575"
   },
+  "三戸 琳仁": {
+    "team": "",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26924/%E4%B8%89%E6%88%B8.png",
+    "color": "#757575"
+  },
   "志賀 李玖": {
     "team": "",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/17341/sendai_shigariku.jpg",
@@ -662,6 +617,11 @@
   "高桑 真之": {
     "team": "",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/13246/06_SANEYUKI.jpg",
+    "color": "#757575"
+  },
+  "髙橋 夢人": {
+    "team": "",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25508/%E9%AB%99%E6%A9%8B.jpg",
     "color": "#757575"
   },
   "武田 創世": {
@@ -729,6 +689,11 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25080/BB7th-SAKURA_05_HASHI_ARAN.jpg",
     "color": "#757575"
   },
+  "畑 駿平": {
+    "team": "",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25509/%E7%95%91.jpg",
+    "color": "#757575"
+  },
   "葉山 侑樹": {
     "team": "",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/16997/tokyo_%E8%91%89%E5%B1%B1%E4%BE%91%E6%A8%B9.jpg",
@@ -739,9 +704,19 @@
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/25087/BB7th-SKY_06_MATSUZAKI_SAKUYA.jpg",
     "color": "#757575"
   },
+  "宮本 琉成": {
+    "team": "",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26932/%E5%AE%AE%E6%9C%AC%E7%90%89%E6%88%90.jpg",
+    "color": "#757575"
+  },
   "森田 璃空": {
     "team": "",
     "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/15325/osaka_moritariku.jpg",
+    "color": "#757575"
+  },
+  "守本 勝俱": {
+    "team": "",
+    "img": "https://ebidan.com/s3/skiyaki/uploads/artist_photo/image/26303/202604_morimotokatsugu.jpg",
     "color": "#757575"
   },
   "八神 遼介": {
