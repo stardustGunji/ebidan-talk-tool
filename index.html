@@ -132,7 +132,6 @@ box-shadow:0 2px 8px rgba(0,0,0,.05);
     <h3>コピー用コード</h3>
     <pre id="output"></pre>
 </div>
-
 <script>
     let MEMBER_DB = {};
     const STAFF_IMG = "https://ebidan.com/s3/skiyaki/uploads/ckeditor/pictures/761972/content_ne.png";
@@ -150,11 +149,16 @@ box-shadow:0 2px 8px rgba(0,0,0,.05);
 
     function normalize(str) {
         if (!str) return "";
-        return str.replace(/\s/g, "").toLowerCase().replace(/[ァ-ン]/g, s => String.fromCharCode(s.charCodeAt(0) - 0x60));
+        // スペースとカッコ類を消し、小文字化、カタカナ→ひらがな変換
+        return str.replace(/[\s()（）]/g, "")
+                  .toLowerCase()
+                  .replace(/[ァ-ン]/g, s => String.fromCharCode(s.charCodeAt(0) - 0x60));
     }
 
-    function findMember(name) {
+    // 指定したリスト（pool）からメンバーを探す関数
+    function searchFromPool(name, pool) {
         const clean = normalize(name);
+        if (!clean) return null;
         
         // スタッフ判定
         if (clean === "staff" || clean === "スタッフ" || clean === "s") {
@@ -166,10 +170,18 @@ box-shadow:0 2px 8px rgba(0,0,0,.05);
             return { name: "一同", img: STAFF_IMG, team: "ALL", color: "#aaa", isAll: true };
         }
 
-        for (const key in MEMBER_DB) {
+        // 1. 完全一致を最優先
+        for (const key in pool) {
+            if (normalize(key) === clean) {
+                return { ...pool[key], name: key };
+            }
+        }
+
+        // 2. 部分一致（名字だけ、または「伊藤佑」のような入力に対応）
+        for (const key in pool) {
             const dbFullname = normalize(key);
             if (dbFullname.includes(clean) || clean.includes(dbFullname)) {
-                return { ...MEMBER_DB[key], name: key };
+                return { ...pool[key], name: key };
             }
         }
         return null;
@@ -188,14 +200,18 @@ box-shadow:0 2px 8px rgba(0,0,0,.05);
         const cLines = iInput.split(/\r?\n/);
         let errors = [];
         let pendingTitle = "";
+        
+        // 今回の参加メンバーだけを記憶するリスト
+        const activeMembers = {};
 
         // ① メンバーリスト
         let mHtml = `<div class="member-profiles-container">`;
         mLines.forEach(line => {
             const namePart = line.trim();
             if (!namePart) return;
-            const d = findMember(namePart);
+            const d = searchFromPool(namePart, MEMBER_DB);
             if (d) {
+                activeMembers[d.name] = d; // 参加メンバーリストに追加
                 mHtml += `
 <div class="member-profile">
     <div class="Profafliliation">${d.team}</div>
@@ -203,104 +219,71 @@ box-shadow:0 2px 8px rgba(0,0,0,.05);
     <div class="Profilename">${d.name}</div>
 </div>`;
             } else {
-                errors.push(namePart);
+                errors.push("【参加メンバー未登録】" + namePart);
             }
         });
         mHtml += `</div><hr>`;
 
         // ② 会話ログ
-// ② 会話ログ
+        let cHtml = `<section class="conversation-log">`;
 
-let cHtml = `<section class="conversation-log">`;
+        cLines.forEach(line => {
+            const raw = line.trim();
+            if (!raw) return;
 
-cLines.forEach(line => {
+            // # 見出し
+            if (raw.startsWith("#")) {
+                pendingTitle = raw.replace(/^#/, "").trim();
+                return;
+            }
 
-    const raw = line.trim();
-
-    if (!raw) return;
-
-    // # 見出し
-if(raw.startsWith("#")){
-
-    pendingTitle =
-    raw.replace(/^#/,"").trim();
-
-    return;
-}
-
-    // > ブリッジ文
-if(raw.startsWith(">")){
-
-    const bridgeText =
-    raw.replace(/^>/,"").trim();
-
-    cHtml += `
-
+            // > ブリッジ文
+            if (raw.startsWith(">")) {
+                const bridgeText = raw.replace(/^>/, "").trim();
+                cHtml += `
 <div class="bridge-block">
+    <div class="bridge-line"></div>
+    ${pendingTitle ? `<h3>${pendingTitle}</h3>` : ""}
+    <p class="bridge">${bridgeText}</p>
+    <div class="bridge-line"></div>
+</div>`;
+                pendingTitle = "";
+                return;
+            }
 
-<div class="bridge-line"></div>
+            const parts = raw.split(/[:：]/);
+            if (parts.length < 2) {
+                errors.push("形式エラー: " + raw);
+                return;
+            }
 
-${
-pendingTitle
-? `<h3>${pendingTitle}</h3>`
-: ""
-}
+            const namePart = parts[0].trim();
+            const text = parts.slice(1).join("：").trim();
 
-<p class="bridge">
-${bridgeText}
-</p>
+            // まず「今回の参加メンバー」から探し、いなければ全体DBから探す
+            let memberData = searchFromPool(namePart, activeMembers);
+            if (!memberData) {
+                memberData = searchFromPool(namePart, MEMBER_DB);
+            }
 
-<div class="bridge-line"></div>
-
-</div>
-
-`;
-
-    pendingTitle = "";
-
-    return;
-}
-
-    const parts = raw.split(/[:：]/);
-
-    if(parts.length < 2){
-
-        errors.push("形式エラー: " + raw);
-
-        return;
-    }
-
-    const namePart = parts[0].trim();
-    const text = parts.slice(1).join("：").trim();
-
-   const memberData = findMember(namePart);
-
-if(memberData){
-
-    const side = memberData.isStaff ? "r" : "l";
-
-    cHtml += `
+            if (memberData) {
+                const side = memberData.isStaff ? "r" : "l";
+                cHtml += `
 <div class="balloon_${side}">
     <div class="faceicon">
         <img src="${memberData.img}" style="border:4px solid ${memberData.color || "#ccc"};">
         <span class="name">${namePart}</span>
     </div>
-
     <div class="says">
         <p>${text}</p>
     </div>
-
 </div>`;
+            } else {
+                errors.push("【発言者不明】" + namePart);
+            }
+        });
 
-    }else{
-
-        errors.push("【発言者不明】" + namePart);
-
-    }
-
-});
-
-cHtml += `</section>`;
+        cHtml += `</section>`;
 
         const final = `<h3>今回の参加メンバー</h3>` + mHtml + cHtml;
         document.getElementById("preview").innerHTML = final;
